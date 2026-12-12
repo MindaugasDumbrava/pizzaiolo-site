@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /order.php
+
+Sitemap: https://pizzaiolo.lt/sitemap.xml

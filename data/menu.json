@@ -1,0 +1,446 @@
+{
+ "margherita-di-bufala": {
+  "name": "Margherita di Bufala",
+  "prices": {
+   "32": 12.4,
+   "42": 17.4
+  },
+  "rm": {
+   "buffalo": "buivolų pieno mocarela",
+   "parmesan": "parmezanas",
+   "oregano": "raudonėlis",
+   "garlicoil": "česnakų aliejus ant krašto"
+  }
+ },
+ "chicken-bbq-meatlovers": {
+  "name": "Chicken BBQ Meatlover's",
+  "prices": {
+   "32": 17.4,
+   "42": 22.4
+  },
+  "rm": {
+   "chorizo": "čorizo dešra",
+   "chicken": "vištiena",
+   "ham": "kumpis",
+   "pepperoni": "pepperoni",
+   "parsley": "petražolės",
+   "garlicoil": "česnakų aliejus ant krašto"
+  }
+ },
+ "hot-chicken": {
+  "name": "Hot Chicken",
+  "prices": {
+   "32": 16.4,
+   "42": 21.4
+  },
+  "rm": {
+   "redonion": "raudonieji svogūnai",
+   "hotchicken": "aštri vištiena",
+   "sweetchili": "saldžiarūgštis čili padažas",
+   "garlicoil": "česnakų aliejus ant krašto"
+  }
+ },
+ "margherita": {
+  "name": "Margherita",
+  "prices": {
+   "32": 12.4,
+   "42": 16.4
+  },
+  "rm": {}
+ },
+ "pepperoni": {
+  "name": "Pepperoni",
+  "prices": {
+   "32": 12.4,
+   "42": 17.4
+  },
+  "rm": {
+   "pepperoni": "pepperoni",
+   "rocket": "rukola"
+  }
+ },
+ "hawaiian": {
+  "name": "Hawaiian",
+  "prices": {
+   "32": 13.4,
+   "42": 18.4
+  },
+  "rm": {
+   "ham": "kumpis",
+   "pineapple": "ananasai"
+  }
+ },
+ "salame": {
+  "name": "Salame",
+  "prices": {
+   "32": 13.4,
+   "42": 18.4
+  },
+  "rm": {
+   "salami": "salami dešra",
+   "redonion": "raudonieji svogūnai"
+  }
+ },
+ "meat-lovers": {
+  "name": "Meat Lover's",
+  "prices": {
+   "32": 16.4,
+   "42": 21.4
+  },
+  "rm": {
+   "ham": "kumpis",
+   "bacon": "šoninė",
+   "salami": "salami dešra",
+   "chicken": "vištiena",
+   "parmesan": "parmezanas"
+  }
+ },
+ "bbq-chicken": {
+  "name": "BBQ Chicken",
+  "prices": {
+   "32": 15.4,
+   "42": 19.4
+  },
+  "rm": {
+   "chicken": "vištiena",
+   "mushroom": "pievagrybiai"
+  }
+ },
+ "vegetarian": {
+  "name": "Vegetarian",
+  "prices": {
+   "32": 14.4,
+   "42": 19.4
+  },
+  "rm": {
+   "redonion": "raudonieji svogūnai",
+   "artichoke": "artišokai",
+   "olives": "juodosios alyvuogės",
+   "cherry": "vyšniniai pomidorai",
+   "parmesan": "parmezanas"
+  }
+ },
+ "buffalo-chicken": {
+  "name": "Buffalo Chicken",
+  "prices": {
+   "32": 14.4,
+   "42": 19.4
+  },
+  "rm": {
+   "buffalo": "buivolų pieno mocarela",
+   "chicken": "vištiena",
+   "redonion": "raudonieji svogūnai",
+   "blue": "mėlynasis sūris"
+  }
+ },
+ "4-cheese": {
+  "name": "4 Cheese",
+  "prices": {
+   "32": 15.4,
+   "42": 21.4
+  },
+  "rm": {
+   "blue": "mėlynasis sūris",
+   "feta": "feta",
+   "parmesan": "parmezanas",
+   "whiteonion": "baltieji svogūnai"
+  }
+ },
+ "country": {
+  "name": "Country",
+  "prices": {
+   "32": 15.4,
+   "42": 20.4
+  },
+  "rm": {
+   "ham": "kumpis",
+   "bacon": "šoninė",
+   "mushroom": "pievagrybiai",
+   "redonion": "raudonieji svogūnai",
+   "pickles": "marinuoti agurkėliai"
+  }
+ },
+ "spicy": {
+  "name": "Spicy 🌶🌶",
+  "prices": {
+   "32": 15.4,
+   "42": 20.4
+  },
+  "rm": {
+   "salami": "salami dešra",
+   "bacon": "šoninė",
+   "jalapeno": "jalapenai",
+   "sundried": "saulėje džiovinti pomidorai"
+  }
+ },
+ "carbonara": {
+  "name": "Carbonara",
+  "prices": {
+   "32": 16.4,
+   "42": 21.4
+  },
+  "rm": {
+   "bacon": "šoninė",
+   "redonion": "raudonieji svogūnai",
+   "egg": "kiaušinis"
+  }
+ },
+ "chorizo": {
+  "name": "Chorizo",
+  "prices": {
+   "32": 15.4,
+   "42": 20.4
+  },
+  "rm": {
+   "chorizo": "čorizo dešra",
+   "sundried": "saulėje džiovinti pomidorai"
+  }
+ },
+ "prosciutto-e-funghi": {
+  "name": "Prosciutto e Funghi",
+  "prices": {
+   "32": 14.4,
+   "42": 19.4
+  },
+  "rm": {
+   "ham": "kumpis",
+   "mushroom": "pievagrybiai"
+  }
+ },
+ "parma": {
+  "name": "Parma",
+  "prices": {
+   "32": 16.4,
+   "42": 21.4
+  },
+  "rm": {
+   "parma": "parmos kumpis",
+   "rocket": "rukola",
+   "parmesan": "parmezanas"
+  }
+ },
+ "bbq-hawaiian-chicken": {
+  "name": "BBQ Hawaiian Chicken",
+  "prices": {
+   "32": 15.4,
+   "42": 20.4
+  },
+  "rm": {
+   "ham": "kumpis",
+   "chicken": "vištiena",
+   "redonion": "raudonieji svogūnai",
+   "pineapple": "ananasai"
+  }
+ },
+ "margherita-vegan": {
+  "name": "Margherita Vegan",
+  "prices": {
+   "32": 12.3
+  },
+  "rm": {}
+ },
+ "salame-vegan": {
+  "name": "Salame Vegan",
+  "prices": {
+   "32": 15.3
+  },
+  "rm": {
+   "vsalami": "augalinis salami"
+  }
+ },
+ "hawaiian-vegan": {
+  "name": "Hawaiian Vegan",
+  "prices": {
+   "32": 15.3
+  },
+  "rm": {
+   "pineapple": "ananasai",
+   "vham": "augalinis kumpis"
+  }
+ },
+ "veggie-blast": {
+  "name": "Veggie Blast",
+  "prices": {
+   "32": 15.3
+  },
+  "rm": {
+   "redonion": "raudonieji svogūnai",
+   "artichoke": "artišokai",
+   "olives": "juodosios alyvuogės"
+  }
+ },
+ "spicy-vegan": {
+  "name": "Spicy Vegan 🌶🌶",
+  "prices": {
+   "32": 14.3
+  },
+  "rm": {
+   "vsalami": "augalinis salami",
+   "vham": "augalinis kumpis",
+   "jalapeno": "jalapenai"
+  }
+ },
+ "garlic-bread": {
+  "name": "Česnakinė duona",
+  "prices": {
+   "0": 6.3
+  },
+  "rm": {
+   "garlic": "česnakai",
+   "pesto": "pesto",
+   "parmesan": "parmezanas"
+  }
+ },
+ "baked-potatoes": {
+  "name": "Keptos bulvytės",
+  "prices": {
+   "0": 5.4
+  },
+  "rm": {}
+ },
+ "chicken-kebab": {
+  "name": "Vištienos kebabas lavaše",
+  "prices": {
+   "0": 9.3
+  },
+  "rm": {
+   "cabbage": "pekino kopūstai",
+   "tomatoes": "pomidorai",
+   "cucumber": "agurkai",
+   "onion": "svogūnai",
+   "mayoyog": "majonezo-jogurto padažas"
+  }
+ },
+ "kebab-combo": {
+  "name": "Kombo: vištienos kebabas ir keptos bulvytės",
+  "prices": {
+   "0": 12.3
+  },
+  "rm": {
+   "cabbage": "pekino kopūstai",
+   "tomatoes": "pomidorai",
+   "cucumber": "agurkai",
+   "onion": "svogūnai",
+   "mayoyog": "majonezo-jogurto padažas"
+  }
+ },
+ "crispy-chicken-burger": {
+  "name": "Crispy Chicken burgeris",
+  "prices": {
+   "0": 11.3
+  },
+  "rm": {
+   "amcheese": "amerikietiškas sūris",
+   "pickles": "marinuoti agurkėliai",
+   "onion": "svogūnai",
+   "lettuce": "salotos",
+   "tomatoes": "pomidorai",
+   "housesauce": "firminis padažas"
+  }
+ },
+ "beef-smash-burger": {
+  "name": "Jautienos Smash burgeris",
+  "prices": {
+   "0": 12.3
+  },
+  "rm": {
+   "amcheese": "amerikietiškas sūris",
+   "pickles": "marinuoti agurkėliai",
+   "onion": "svogūnai",
+   "lettuce": "salotos",
+   "tomatoes": "pomidorai",
+   "housesauce": "firminis padažas"
+  }
+ },
+ "beef-burger": {
+  "name": "Jautienos burgeris",
+  "prices": {
+   "0": 12.3
+  },
+  "rm": {
+   "homemayo": "naminis majonezas",
+   "garlicmayo": "česnakinis majonezas",
+   "whiteonion": "baltieji svogūnai",
+   "iceberg": "iceberg salotos",
+   "tomatoes": "pomidorai",
+   "pickles": "marinuoti agurkėliai"
+  }
+ },
+ "tiramisu": {
+  "name": "Tiramisu",
+  "prices": {
+   "0": 7.0
+  },
+  "rm": {}
+ },
+ "coca-cola-zero": {
+  "name": "Coca-Cola Zero, 330 ml",
+  "prices": {
+   "0": 2.0
+  },
+  "rm": {}
+ },
+ "fanta": {
+  "name": "Fanta, 330 ml",
+  "prices": {
+   "0": 2.0
+  },
+  "rm": {}
+ },
+ "sprite": {
+  "name": "Sprite, 330 ml",
+  "prices": {
+   "0": 2.0
+  },
+  "rm": {}
+ },
+ "coca-cola": {
+  "name": "Coca-Cola, 330 ml",
+  "prices": {
+   "0": 2.0
+  },
+  "rm": {}
+ },
+ "neptunas-still": {
+  "name": "Neptūnas negazuotas, 500 ml",
+  "prices": {
+   "0": 2.0
+  },
+  "rm": {}
+ },
+ "neptunas-sparkling": {
+  "name": "Neptūnas gazuotas, 500 ml",
+  "prices": {
+   "0": 2.0
+  },
+  "rm": {}
+ },
+ "sauce-tomato": {
+  "name": "Naminis pomidorų",
+  "prices": {
+   "0": 0.5
+  },
+  "rm": {}
+ },
+ "sauce-hot": {
+  "name": "Naminis aštrus",
+  "prices": {
+   "0": 0.5
+  },
+  "rm": {}
+ },
+ "sauce-dill": {
+  "name": "Naminis pikantiškas",
+  "prices": {
+   "0": 0.5
+  },
+  "rm": {}
+ },
+ "sauce-garlic": {
+  "name": "Naminis česnakinis",
+  "prices": {
+   "0": 0.5
+  },
+  "rm": {}
+ }
+}
