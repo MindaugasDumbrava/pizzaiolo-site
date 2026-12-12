@@ -1,0 +1,15 @@
+# Pizzaiolo
+
+> Pizzaiolo is a takeaway pizzeria in Vilnius, Lithuania (Pylimo g. 55) serving hand-made Pizza Romana: dough kneaded by the owner, base shaped by hand, baked to a crisp crust. Pizza chef since 2006. Pay and collect at the pizzeria; orders also via Wolt and Bolt Food.
+
+- Address: Pylimo g. 55, Vilnius, Lithuania
+- Order email: uzsakymai@pizzaiolo.lt
+- Languages: Lithuanian, English, Russian, German
+
+## Pages
+- [Home (LT)](https://pizzaiolo.lt/): about the pizzeria and how to order
+- [Menu (LT)](https://pizzaiolo.lt/meniu/): pizzas (32 and 42 cm), kebabs, burgers, sides, drinks with prices
+- [Order takeaway](https://pizzaiolo.lt/uzsakymas/): online order form, pay on pickup
+- [Contacts](https://pizzaiolo.lt/kontaktai/): address, hours, map
+- [English](https://pizzaiolo.lt/en/) · [Русский](https://pizzaiolo.lt/ru/) · [Deutsch](https://pizzaiolo.lt/de/)
+- [Sitemap](https://pizzaiolo.lt/sitemap.xml)

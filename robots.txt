@@ -2,4 +2,40 @@ User-agent: *
 Allow: /
 Disallow: /order.php
 
+User-agent: GPTBot
+Allow: /
+Disallow: /order.php
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /order.php
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /order.php
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /order.php
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /order.php
+
+User-agent: Claude-User
+Allow: /
+Disallow: /order.php
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /order.php
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /order.php
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /order.php
+
 Sitemap: https://pizzaiolo.lt/sitemap.xml
