@@ -29,3 +29,11 @@ Require all denied
 <Files "config.example.php">
 Require all denied
 </Files>
+
+# HTML always revalidated (CDN/browsers), CSS/JS are versioned with ?v=
+<IfModule mod_headers.c>
+<FilesMatch "\.(html|webmanifest|xml|txt)$">
+Header set Cache-Control "no-cache"
+</FilesMatch>
+</IfModule>
+RedirectMatch 404 ^/\.git

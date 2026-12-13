@@ -1,0 +1,18 @@
+name: Deploy to pizzaiolo.lt
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency: deploy
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Tell the server to pull the latest main
+        run: |
+          sleep 5
+          for i in 1 2 3; do
+            out=$(curl -sS -m 110 "https://pizzaiolo.lt/deploy.php?cleanup=1") && echo "$out" && echo "$out" | grep -q '"ok": true' && exit 0
+            echo "retry $i"; sleep 15
+          done
+          exit 1
