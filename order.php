@@ -80,33 +80,47 @@ $txt .= "\nIŠ VISO: " . eur($total) . " (mokama atsiimant picerijoje)\n\n";
 $txt .= "Klientas: $name\nTelefonas: $phone\nKomentaras: " . ($comment !== '' ? $comment : '—') . "\n\n";
 $txt .= "Gauta: $received · Svetainės kalba: $langName\n";
 
-// ---------- HTML version (inline styles for email clients)
-$td = 'padding:10px 8px;border-bottom:1px solid #eee;vertical-align:top;';
+// ---------- HTML version (inline styles for email clients; calm warm palette, high contrast text)
+$ink = '#2b2622'; $mut = '#8a8178'; $line = '#ece6dc'; $gold = '#b8893a';
 $rows = '';
 foreach ($lines as $l) {
-    $rows .= '<tr><td style="' . $td . 'font-size:20px;font-weight:700;white-space:nowrap">' . $l['qty'] . ' ×</td>'
-        . '<td style="' . $td . 'font-size:17px"><b>' . h($l['name']) . '</b>'
-        . ($l['size'] ? ' <span style="color:#555">(' . h($l['size']) . ')</span>' : '')
-        . ($l['rm'] ? '<div style="margin-top:6px;padding:4px 8px;background:#fde2e1;color:#b3261e;font-weight:700;border-radius:4px;display:inline-block">BE: ' . h(mb_strtoupper(implode(', ', $l['rm']))) . '</div>' : '')
-        . '</td><td style="' . $td . 'font-size:16px;text-align:right;white-space:nowrap">' . eur($l['sum']) . '</td></tr>';
+    $rows .= '<tr><td style="padding:14px 0;border-top:1px solid ' . $line . ';vertical-align:top;width:44px;font-size:18px;font-weight:700;color:' . $gold . '">' . $l['qty'] . '×</td>'
+        . '<td style="padding:14px 0;border-top:1px solid ' . $line . ';vertical-align:top;font-size:17px;line-height:1.35;color:' . $ink . '">' . h($l['name'])
+        . ($l['size'] ? ' <span style="color:' . $mut . ';font-size:15px;white-space:nowrap">· ' . h($l['size']) . '</span>' : '')
+        . ($l['rm'] ? '<div style="margin-top:6px;font-size:15px;color:#b4443a"><span style="font-weight:700">Be:</span> ' . h(implode(', ', $l['rm'])) . '</div>' : '')
+        . '</td><td style="padding:14px 0;border-top:1px solid ' . $line . ';vertical-align:top;text-align:right;white-space:nowrap;font-size:16px;color:' . $ink . '">' . eur($l['sum']) . '</td></tr>';
 }
-$whenBox = $asap ? 'KUO GREIČIAU' : 'Šiandien ' . h($in['time']);
-$html = '<!DOCTYPE html><html lang="lt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"></head>'
-    . '<body style="margin:0;padding:0;background:#f3efe8;font-family:Arial,Helvetica,sans-serif;color:#111">'
-    . '<div style="max-width:600px;margin:0 auto;background:#fff">'
-    . '<div style="background:#0d0b09;color:#f3e6c8;padding:18px 20px"><div style="font-size:13px;letter-spacing:2px;color:#d4a84b">PIZZAIOLO · PYLIMO G. 55</div>'
-    . '<div style="font-size:28px;font-weight:700;margin-top:4px">Užsakymas Nr. ' . $no . '</div></div>'
-    . '<div style="padding:16px 20px;background:#d4a84b;color:#0d0b09"><div style="font-size:13px;font-weight:700;letter-spacing:1px">ATSIĖMIMO LAIKAS</div>'
-    . '<div style="font-size:30px;font-weight:700">' . $whenBox . '</div></div>'
-    . '<div style="padding:16px 20px"><table role="presentation" style="width:100%;border-collapse:collapse;font-size:16px">'
-    . '<tr><td style="padding:4px 0;color:#555;width:110px">Klientas</td><td style="padding:4px 0;font-size:18px;font-weight:700">' . h($name) . '</td></tr>'
-    . '<tr><td style="padding:4px 0;color:#555">Telefonas</td><td style="padding:4px 0;font-size:18px;font-weight:700"><a href="tel:' . h($telHref) . '" style="color:#0b57d0">' . h($phone) . '</a></td></tr>'
-    . '</table></div>'
-    . ($comment !== '' ? '<div style="margin:0 20px 8px;padding:12px 14px;background:#fff4cc;border-left:5px solid #e0a800;font-size:16px"><b>Komentaras:</b> ' . h($comment) . '</div>' : '')
-    . '<div style="padding:8px 12px"><table role="presentation" style="width:100%;border-collapse:collapse">' . $rows
-    . '<tr><td></td><td style="padding:14px 8px;font-size:18px;font-weight:700">IŠ VISO (' . $count . ' vnt.)</td><td style="padding:14px 8px;font-size:22px;font-weight:700;text-align:right;white-space:nowrap">' . eur($total) . '</td></tr></table></div>'
-    . '<div style="margin:0 20px 16px;padding:10px 14px;background:#e8f3ea;color:#1e5c2b;font-weight:700">Mokama atsiimant picerijoje</div>'
-    . '<div style="padding:12px 20px;border-top:1px solid #eee;color:#777;font-size:13px">Gauta ' . h($received) . ' · Svetainės kalba: ' . h($langName) . ' · pizzaiolo.lt</div>'
+$whenBig = $asap ? 'Kuo greičiau' : h($in['time']);
+$whenSub = $asap ? 'apie 20–30 min.' : 'šiandien';
+$label = 'font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:' . $mut . ';';
+$html = '<!DOCTYPE html><html lang="lt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="color-scheme" content="light"></head>'
+    . '<body style="margin:0;padding:24px 12px;background:#f6f2ec;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:' . $ink . '">'
+    . '<div style="max-width:560px;margin:0 auto;background:#ffffff;border-radius:14px;overflow:hidden;border:1px solid ' . $line . '">'
+    // header
+    . '<div style="padding:22px 26px 18px;border-bottom:3px solid ' . $gold . '">'
+    . '<div style="' . $label . '">Pizzaiolo · naujas užsakymas</div>'
+    . '<div style="font-size:30px;font-weight:700;margin-top:4px;color:' . $ink . '">Nr. ' . $no . '</div></div>'
+    // pickup + customer
+    . '<table role="presentation" style="width:100%;border-collapse:collapse"><tr>'
+    . '<td style="padding:20px 26px;vertical-align:top;width:50%;background:#fbf6ec">'
+    . '<div style="' . $label . '">Atsiėmimas</div>'
+    . '<div style="font-size:24px;font-weight:700;margin-top:4px;color:' . $ink . '">' . $whenBig . '</div>'
+    . '<div style="font-size:14px;color:' . $mut . ';margin-top:2px">' . $whenSub . '</div></td>'
+    . '<td style="padding:20px 26px;vertical-align:top;width:50%">'
+    . '<div style="' . $label . '">Klientas</div>'
+    . '<div style="font-size:18px;font-weight:700;margin-top:4px;color:' . $ink . '">' . h($name) . '</div>'
+    . '<div style="margin-top:4px;font-size:16px"><a href="tel:' . h($telHref) . '" style="color:' . $ink . ';text-decoration:none;border-bottom:1px solid ' . $gold . '">' . h($phone) . '</a></div></td>'
+    . '</tr></table>'
+    // comment
+    . ($comment !== '' ? '<div style="margin:18px 26px 0;padding:12px 16px;background:#fbf6ec;border-radius:10px;font-size:15px;line-height:1.45;color:' . $ink . '"><span style="' . $label . 'display:block;margin-bottom:4px">Komentaras</span>' . h($comment) . '</div>' : '')
+    // items
+    . '<div style="padding:18px 26px 4px"><div style="' . $label . 'margin-bottom:6px">Užsakymas</div>'
+    . '<table role="presentation" style="width:100%;border-collapse:collapse">' . $rows
+    . '<tr><td style="padding:16px 0 0;border-top:2px solid ' . $ink . '"></td><td style="padding:16px 0 0;border-top:2px solid ' . $ink . ';font-size:16px;color:' . $mut . '">Iš viso · ' . $count . ' vnt.</td>'
+    . '<td style="padding:16px 0 0;border-top:2px solid ' . $ink . ';text-align:right;white-space:nowrap;font-size:22px;font-weight:700;color:' . $ink . '">' . eur($total) . '</td></tr></table>'
+    . '<div style="margin-top:6px;text-align:right;font-size:14px;color:#4e7a55">Mokama atsiimant picerijoje</div></div>'
+    // footer
+    . '<div style="padding:18px 26px;margin-top:14px;font-size:12px;color:' . $mut . ';border-top:1px solid ' . $line . '">Gauta ' . h($received) . ' · svetainės kalba: ' . h($langName) . '</div>'
     . '</div></body></html>';
 
 $subject = "Užsakymas Nr. $no · " . ($asap ? 'kuo greičiau' : $in['time']) . " · $name · " . eur($total);
