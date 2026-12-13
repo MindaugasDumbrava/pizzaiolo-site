@@ -11,5 +11,5 @@
 - [Menu (LT)](https://pizzaiolo.lt/meniu/): pizzas (32 and 42 cm), kebabs, burgers, sides, drinks with prices
 - [Order takeaway](https://pizzaiolo.lt/uzsakymas/): online order form, pay on pickup
 - [Contacts](https://pizzaiolo.lt/kontaktai/): address, hours, map
-- [English](https://pizzaiolo.lt/en/) · [Русский](https://pizzaiolo.lt/ru/) · [Deutsch](https://pizzaiolo.lt/de/)
+- [English](https://pizzaiolo.lt/en/) · [Russian](https://pizzaiolo.lt/ru/) · [German](https://pizzaiolo.lt/de/)
 - [Sitemap](https://pizzaiolo.lt/sitemap.xml)
