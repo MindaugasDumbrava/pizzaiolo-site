@@ -175,7 +175,7 @@ if(PAGE==="order"){
       .then(function(x){
         if(!x.ok)throw 0;
         cart=[];save();bar();
-        document.getElementById("ordwrap").hidden=true;document.getElementById("done").hidden=false;window.scrollTo(0,0);
+        document.getElementById("ordwrap").hidden=true;document.getElementById("done").hidden=false;if(x.j.no){var on=document.getElementById("ordno");if(on){on.querySelector("b").textContent=x.j.no;on.hidden=false}}window.scrollTo(0,0);
       })
       .catch(function(){
         var body=cart.map(function(l){return l.qty+"x "+l.name+(l.rmn&&l.rmn.length?" ("+sh.dataset.without+": "+l.rmn.join(", ")+")":"")+" - "+eur(l.price*l.qty)}).join("\n")+"\n\n"+eur(total())+"\n\n"+payload.name+"\n"+payload.phone+"\n"+(payload.when==="time"?payload.time:"ASAP")+"\n"+payload.comment;

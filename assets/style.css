@@ -277,3 +277,4 @@ html.noscroll,html.noscroll body{overflow:hidden}
 a.dchip:hover{border-color:var(--gold);color:var(--gold)!important}
 
 main{min-height:65vh}
+.ordno{font-size:1.1rem;margin:6px 0 10px}.ordno b{font-size:1.5rem;color:var(--gold,#d4a84b);margin-left:4px}
